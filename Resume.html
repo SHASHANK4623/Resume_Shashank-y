@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shashank Y - Resume</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+        }
+
+        .section-title {
+            font-weight: 700;
+            font-size: 1.125rem;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: #2563eb;
+            border-bottom: 2px solid #dbeafe;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .list-bullet {
+            list-style-type: disc;
+            padding-left: 1.25rem;
+        }
+
+        a {
+            color: #1d4ed8;
+            word-break: break-all;
+        }
+
+        a:hover {
+            color: #2563eb;
+        }
+
+        @media print {
+            @page {
+                size: A4;
+                margin: 0;
+            }
+
+            html,
+            body {
+                width: 210mm;
+                height: 297mm;
+                margin: 0;
+                padding: 0;
+                background-color: #fff;
+                -webkit-print-color-adjust: exact;
+                print-color-adjust: exact;
+            }
+
+            .resume-container {
+                box-shadow: none !important;
+                margin: 0 !important;
+                padding: 1cm 1.2cm !important;
+                max-width: 100% !important;
+                border-radius: 0 !important;
+            }
+        }
+    </style>
+</head>
+
+<body class="text-gray-800">
+    <div class="max-w-4xl mx-auto my-6 p-6 sm:p-8 bg-white shadow-lg resume-container">
+
+        <!-- HEADER -->
+        <header class="border-b border-gray-300 pb-4 mb-6 text-center">
+            <h1 class="text-3xl font-bold text-gray-900">SHASHANK Y</h1>
+            <p class="text-lg font-medium text-blue-600">Junior Software Engineer</p>
+
+            <div class="mt-4 flex flex-wrap justify-center gap-x-6 gap-y-2 text-sm text-gray-700">
+                <span class="flex items-center gap-1">
+                    <i class="fas fa-map-marker-alt text-blue-600"></i> Bengaluru, Karnataka
+                </span>
+                <a href="tel:+916363422325" class="flex items-center gap-1 hover:text-blue-600">
+                    <i class="fas fa-phone-alt text-blue-600"></i> +91-6363422325
+                </a>
+                <a href="mailto:shashanky.dev@gmail.com" class="flex items-center gap-1 hover:text-blue-600">
+                    <i class="fas fa-envelope text-blue-600"></i> shashanky.dev@gmail.com
+                </a>
+                <a href="https://www.linkedin.com/in/shashank-y-94b5432bb" target="_blank"
+                    class="flex items-center gap-1 hover:text-blue-600">
+                    <i class="fab fa-linkedin text-blue-600"></i> linkedin.com/in/shashank-y
+                </a>
+                <a href="https://github.com/SHASHANK4623" target="_blank"
+                    class="flex items-center gap-1 hover:text-blue-600">
+                    <i class="fab fa-github text-blue-600"></i> github.com/SHASHANK4623
+                </a>
+                <a href="https://v0-shashank-portfolio-website.vercel.app/" target="_blank"
+                    class="flex items-center gap-1 hover:text-blue-600">
+                    <i class="fas fa-globe text-blue-600"></i> Portfolio Website
+                </a>
+            </div>
+        </header>
+
+        <main class="grid grid-cols-1 md:grid-cols-3 gap-x-8">
+
+            <!-- LEFT SIDE -->
+            <div class="md:col-span-2 space-y-6">
+
+                <!-- SUMMARY -->
+                <section>
+                    <h2 class="section-title">Summary</h2>
+                    <p class="text-sm leading-relaxed text-gray-700">
+                        I am an innovative Software Engineer skilled in Python, Java, and MySQL, experienced in building scalable full-stack applications and optimizing algorithmic performance. I successfully boosted application efficiency by 20% through backend optimization and completed data-driven projects that enhanced process scalability. My strong foundation in data structures and algorithms strengthens my problem-solving skills for complex challenges.
+                    </p>
+                </section>
+
+                <!-- EXPERIENCE -->
+                <section>
+                    <h2 class="section-title">Experience</h2>
+                    <div>
+                        <div class="flex justify-between items-baseline">
+                            <h3 class="font-bold text-gray-800 text-sm">Software Development Intern</h3>
+                            <p class="text-xs font-medium text-gray-500">Feb 2025 – Apr 2025</p>
+                        </div>
+                        <p class="text-xs text-gray-600">Pinnacle College, Bangalore</p>
+                        <ul class="list-bullet mt-2 space-y-1 text-sm text-gray-700">
+                            <li>Engineered a dynamic pizza ordering platform featuring real-time menu browsing and order customization.</li>
+                            <li>Crafted a responsive front-end with HTML, CSS, and JavaScript to deliver an engaging user experience.</li>
+                            <li>Integrated a MySQL database and executed server-side functionality with PHP to manage users, orders, and menu data.</li>
+                            <li>Delivered a secure, user-friendly plan ensuring smooth functionality and robust data handling.</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- PROJECTS -->
+                <section>
+                    <h2 class="section-title">Projects</h2>
+                    <div class="space-y-4">
+
+                        <div>
+                            <div class="flex justify-between items-baseline">
+                                <h3 class="font-bold text-gray-800 text-sm">Sorting & Searching Visualizer</h3>
+                                <p class="text-xs font-medium text-gray-500">Flask, Python</p>
+                            </div>
+                            <ul class="list-bullet mt-1 space-y-1 text-sm text-gray-700">
+                                <li>Developed an interactive web application to visualize algorithms, increasing learner engagement by 40%.</li>
+                                <li>Optimized the processing of large datasets, reducing algorithm execution time by 15%.</li>
+                                <li>Planned a responsive UI with HTML/CSS/JS that reduced user confusion by 30% in feedback surveys.</li>
+                            </ul>
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between items-baseline">
+                                <h3 class="font-bold text-gray-800 text-sm">Blind 75 DSA Tracker</h3>
+                                <p class="text-xs font-medium text-gray-500">Spring Boot, Java</p>
+                            </div>
+                            <ul class="list-bullet mt-1 space-y-1 text-sm text-gray-700">
+                                <li>Authored solutions for 75+ DSA problems using multiple approaches, improving problem-solving speed by 40%.</li>
+                                <li>Applied advanced techniques (Prefix Sum, Hashing, DP), increasing code optimization efficiency by 35%.</li>
+                                <li>Published a GitHub repository that gained 100+ peer views and forks for its clean, scalable solutions.</li>
+                            </ul>
+                        </div>
+
+                        <div>
+                            <div class="flex justify-between items-baseline">
+                                <h3 class="font-bold text-gray-800 text-sm">Parking Lot System</h3>
+                                <p class="text-xs font-medium text-gray-500">Java, OOP, LLD</p>
+                            </div>
+                            <ul class="list-bullet mt-1 space-y-1 text-sm text-gray-700">
+                                <li>Developed and executed a console-based system applying OOP & LLD for vehicle and slot management.</li>
+                                <li>Utilized efficient data structures for real-time allocation and management of parking slots.</li>
+                                <li>Established a menu-driven interface with input validation to ensure a smooth, error-free user experience.</li>
+                            </ul>
+                        </div>
+
+                    </div>
+                </section>
+            </div>
+
+            <!-- RIGHT SIDE -->
+            <div class="md:col-span-1 space-y-6">
+
+                <!-- SKILLS -->
+                <section>
+                    <h2 class="section-title">Skills</h2>
+                    <div class="space-y-3 text-sm">
+                        <div>
+                            <h3 class="font-semibold text-gray-700">Programming</h3>
+                            <p class="text-xs text-gray-600">Python, Java</p>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-gray-700">Web Development</h3>
+                            <p class="text-xs text-gray-600">HTML5, CSS3, Flask (Basic)</p>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-gray-700">Backend & Database</h3>
+                            <p class="text-xs text-gray-600">Spring Boot (Basic), MySQL</p>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-gray-700">Core Concepts</h3>
+                            <p class="text-xs text-gray-600">Data Structures & Algorithms, OOP</p>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-gray-700">Tools & Platforms</h3>
+                            <p class="text-xs text-gray-600">Git, GitHub, VS Code, Vercel</p>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-gray-700">Soft Skills</h3>
+                            <p class="text-xs text-gray-600">Active Listening, Collaboration, Teamwork</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- EDUCATION -->
+                <section>
+                    <h2 class="section-title">Education</h2>
+                    <div class="space-y-4">
+                        <div>
+                            <h3 class="font-semibold text-gray-800 text-sm">BCA, Computer Science</h3>
+                            <p class="text-xs text-gray-600">Pinnacle Institute of Mgmt. & Science</p>
+                            <p class="text-xs text-gray-500">Aug 2022 – Jun 2025 | CGPA: 8/10</p>
+                            <p class="text-xs text-gray-600">Studied Data Structures, Algorithms, DBMS, Web Tech, and OOP.</p>
+                            <p class="text-xs text-gray-600">Worked extensively with Java, Python, and SQL.</p>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-gray-800 text-sm">Pre-University, CEBA</h3>
+                            <p class="text-xs text-gray-600">Mahesh PU College</p>
+                            <p class="text-xs text-gray-500">2020 – 2022 | 89.33%</p>
+                            <p class="text-xs text-gray-600">Acquired fundamentals of business operations, planning, and marketing.</p>
+                            <p class="text-xs text-gray-600">Developed skills in financial management and economic data analysis.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- CERTIFICATIONS -->
+                <section>
+                    <h2 class="section-title">Certifications</h2>
+                    <div class="space-y-3 text-sm">
+                        <p><strong>Python 101 for Data Science</strong> – Enhanced data handling speed by 40% using libraries like Pandas.</p>
+                        <p><strong>Java with DSA (Ongoing)</strong> – Solved problems using Brute Force, Prefix Sum, and Two Pointers techniques.</p>
+                    </div>
+                </section>
+
+                <!-- INTERESTS -->
+                <section>
+                    <h2 class="section-title">Interests</h2>
+                    <ul class="list-bullet mt-1 space-y-1 text-sm text-gray-700">
+                        <li>Software Engineering</li>
+                        <li>AI/ML</li>
+                        <li>Data Science</li>
+                        <li>Building personal projects</li>
+                        <li>Exploring new technologies</li>
+                    </ul>
+                </section>
+
+            </div>
+        </main>
+    </div>
+</body>
+
+</html>
